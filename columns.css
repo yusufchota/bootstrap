@@ -1,0 +1,20 @@
+.container{
+    border: 1px solid rgb(200, 155, 242);
+    padding-bottom: 300px;
+    background: rgb(225, 200, 248);
+}
+[class^="col"]{
+    border: 1px solid rgb(213, 78, 244);
+    background: rgb(239, 174, 239);
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+body{
+    height: 3000px;
+}
+p{
+    color: rgb(129, 22, 229);
+    text-align: center;
+    padding-top: 10px;
+}

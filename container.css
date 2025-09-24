@@ -1,0 +1,47 @@
+body{
+    margin-top: 100px;
+}
+body::before{
+    content: 'XS';
+    color: blue;
+    font-size: 16px;
+    font-weight: bold;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 10px;
+    left: 10px;
+    border: 2px solid black;
+    width: 30px;
+    border-radius: 50px;
+}
+@media (min-width : 576px){
+    body::before{
+        content: 'XS';
+    }
+}
+@media (min-width : 768px){
+    body::before{
+        content: 'MD';
+    }
+}
+@media (min-width : 992px){
+    body::before{
+        content: 'lg';
+    }
+}
+@media (min-width : 1200px){
+    body::before{
+        content: 'xl';
+    }
+}
+@media (min-width : 1400px){
+    body::before{
+        content: 'xxl';
+    }
+}
+.container{
+    border: 1px solid black;
+    background: rgb(231, 132, 244);
+}
